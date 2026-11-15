@@ -259,11 +259,12 @@ footer { padding-block: 28px; color: var(--muted); font-size: 13px; border-top: 
         <div class="content">
           <div>
             <h3>The game</h3>
-            <p class="todo">[Two sentences: genre, what the player does, and the hook. Embed a 60 to 90 second trailer or gameplay video above this.]</p>
+            <p class="todo">A Rougelike shooter based around moving around in a procedurally generated ship with a giant mech.</p>
           </div>
           <div>
             <h3>Turret AI</h3>
-            <p class="todo">[What the turret needed to do. How you structured it (state machine, behavior tree, perception). How it picks a target and when it fires. One GIF of it working.]</p>
+            <p class="todo">The turret was constructed to activate on interval timers based on a danger rating system.
+              When activated the turret would utilize an unreal behavior tree checking it's line of sight and swap between idle, tracking, and armed states</p>
             <pre><code>// Paste 10 to 20 lines you are proud of, e.g. target scoring
 float ATurret::ScoreTarget(const AActor* Target) const
 {
